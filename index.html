@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Куда пойти учиться: справочник по Москве</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>Куда пойти учиться в Москве</h1>
+  <p class="lead">Справочник для 9–11 классов: институты и колледжи, направления и что нужно знать при выборе.</p>
+  <input class="search" id="q" type="search" placeholder="Поиск: название, профессия, направление" aria-label="Поиск">
+  <div class="row" id="fType" aria-label="Тип"></div>
+  <div class="row" id="fAfter" aria-label="После какого класса"></div>
+  <div class="row" id="fDir" aria-label="Направление"></div>
+  <div class="meta"><span id="count"></span></div>
+  <div class="grid" id="list"></div>
+  <div class="empty" id="empty" hidden>Ничего не найдено. Сбрось фильтры или измени запрос.</div>
+</div>
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+<script src="script.js"></script>
+</body>
+</html>
